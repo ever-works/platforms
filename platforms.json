@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"catalogVersion": "0.4.1",
+	"catalogVersion": "0.5.0",
 	"platforms": [
 		{
 			"id": "app-ever-co",
@@ -104,6 +104,71 @@
 				"production": "https://app.ever.tech",
 				"stage": "https://app-stage.ever.tech",
 				"develop": "https://app-dev.ever.tech"
+			}
+		},
+		{
+			"id": "ever-one",
+			"name": "Ever One",
+			"description": "The open platform under Ever apps",
+			"icon": "icons/ever-one.svg",
+			"order": 90,
+			"status": "available",
+			"urls": {
+				"production": "TBD",
+				"stage": "https://one-app-stage.ever.co",
+				"develop": "https://one-app-dev.ever.co"
+			}
+		},
+		{
+			"id": "ever-now",
+			"name": "Ever Now",
+			"description": "The open market for time",
+			"icon": "icons/ever-now.svg",
+			"order": 100,
+			"status": "available",
+			"urls": {
+				"production": "TBD",
+				"stage": "https://now-stage.ever.co",
+				"develop": "https://now-dev.ever.co"
+			}
+		},
+		{
+			"id": "ever-ops",
+			"name": "Ever Ops",
+			"description": "Mission control for AI agents and teams",
+			"icon": "icons/ever-ops.svg",
+			"order": 110,
+			"status": "available",
+			"urls": {
+				"production": "TBD",
+				"stage": "https://ops-stage.ever.co",
+				"develop": "https://ops-app-dev.ever.co"
+			}
+		},
+		{
+			"id": "ever-pay",
+			"name": "Ever Pay",
+			"description": "Payments that stream by the second",
+			"icon": "icons/ever-pay.svg",
+			"order": 120,
+			"status": "available",
+			"urls": {
+				"production": "TBD",
+				"stage": "https://pay-app-stage.ever.co",
+				"develop": "https://pay-app-dev.ever.co"
+			}
+		},
+		{
+			"id": "ever-fire",
+			"name": "Ever Fire",
+			"description": "Local AI, tuned to your machine",
+			"icon": "icons/ever-fire.svg",
+			"order": 130,
+			"status": "available",
+			"urls": {
+				"production": "TBD",
+				"stage": "https://fire-stage.ever.co",
+				"develop": "https://fire-dev.ever.co"
 			}
 		}
 	]

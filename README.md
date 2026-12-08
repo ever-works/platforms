@@ -8,12 +8,13 @@ in.
 `platforms.json` from the raw host and then each referenced icon, so a change here is a change to every
 launcher without a deploy.
 
-> **Status:** eight entries, in the order every Ever app lists them (Ever Platform, Works, Teams, Gauzy, Rec,
-> Traduora, Demand, Tech), each with its one line and official icon. Each address is the product's **app** for
-> that environment, or its production app where that environment has none (in-app switcher brief, owner
+> **Status:** thirteen entries. The eight every Ever app lists, in its order (Ever Platform, Works, Teams, Gauzy,
+> Rec, Traduora, Demand, Tech), each with its one line and official icon. Each address is the product's **app**
+> for that environment, or its production app where that environment has none (in-app switcher brief, owner
 > 2026-11-26). Ever Demand is listed as `soon`: the launcher shows it with a **Soon** chip and never as a link.
-> No address is `TBD`. Two hosts are still being built and do not answer yet; see **Hosts still being
-> built** below.
+> Then the five apps born in Ever Labs (Ever One, Now, Ops, Pay, Fire), on stage and develop only: their
+> production address is `TBD`, so production launchers do not list them yet. Two of the eight hosts are still
+> being built and do not answer yet; see **Hosts still being built** below.
 
 ---
 
@@ -83,6 +84,11 @@ missing environment is a visible error here rather than a silently absent tile.
 | 60 | `ever-traduora` | Ever Traduora | `available` | Translation management for teams | https://app.traduora.co | https://app.traduora.co | https://demo.traduora.co |
 | 70 | `ever-demand` | Ever Demand | `soon` | Commerce and on-demand marketplaces | https://app.everdemand.co | https://app.everdemand.co | https://app.everdemand.co |
 | 80 | `ever-tech` | Ever Tech | `available` | Engineers and operated agents for hire | https://app.ever.tech | https://app-stage.ever.tech | https://app-dev.ever.tech |
+| 90 | `ever-one` | Ever One | `available` | The open platform under Ever apps | `TBD` | https://one-app-stage.ever.co | https://one-app-dev.ever.co |
+| 100 | `ever-now` | Ever Now | `available` | The open market for time | `TBD` | https://now-stage.ever.co | https://now-dev.ever.co |
+| 110 | `ever-ops` | Ever Ops | `available` | Mission control for AI agents and teams | `TBD` | https://ops-stage.ever.co | https://ops-app-dev.ever.co |
+| 120 | `ever-pay` | Ever Pay | `available` | Payments that stream by the second | `TBD` | https://pay-app-stage.ever.co | https://pay-app-dev.ever.co |
+| 130 | `ever-fire` | Ever Fire | `available` | Local AI, tuned to your machine | `TBD` | https://fire-stage.ever.co | https://fire-dev.ever.co |
 
 Each address is the product's **app** for that environment (owner, 2026-11-26: the switcher goes to the apps,
 not the websites), or its production app where that environment has none. Ever Tech links to its client app
@@ -90,16 +96,22 @@ not the websites), or its production app where that environment has none. Ever T
 Ever websites (homelab `docs/brand/EVER-SITES-UNIFIED-CHROME.md` §4 and §4b); Ever Works translates them
 into its 21 languages by id. Every additional entry is a per-entry decision with a named owner, not a batch one.
 
+The five apps born in Ever Labs link their stage and develop apps, or their site where an environment has no
+app yet (Ever Now and Ever Fire, Ever Ops on stage). Their production address stays `TBD` until the owner puts
+them in the production launchers: `TBD` means "no address in this environment", so the entry is not shown there.
+Ever Zero is a framework inside Ever One, not an app: it has no entry.
+
 ## Icons
 
 Each icon is the product's official icon as its own site serves it (`favicon.svg`), and Ever Traduora's is the
 logo of its documentation site (`icons/ever-traduora.png`, 400 × 400). Ever Works and Ever Teams currently
 share one site icon, so their tiles look alike until either product publishes its own mark; the names tell
-them apart.
+them apart. The five apps born in Ever Labs have the Ever websites' placeholder tile (the initial on a dark
+square) until each publishes its own mark.
 
 ## Hosts still being built
 
-No address is `TBD`. Two of them do not answer yet, on purpose (owner, 2026-11-26):
+Of the eight, no address is `TBD`. Two of them do not answer yet, on purpose (owner, 2026-11-26):
 
 1. **`ever-traduora` → https://app.traduora.co** (production and stage): Ever Traduora as SaaS, being built.
    Develop links to the live demo, https://demo.traduora.co.
