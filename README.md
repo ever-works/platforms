@@ -85,8 +85,8 @@ missing environment is a visible error here rather than a silently absent tile.
 | 80 | `ever-tech` | Ever Tech | `available` | Engineers and operated agents for hire | https://app.ever.tech | https://app-stage.ever.tech | https://app-dev.ever.tech |
 
 Each address is the product's **app** for that environment (owner, 2026-11-26: the switcher goes to the apps,
-not the websites), or its production app where that environment has none. Ever Tech has no app yet, so it
-links to its site, https://ever.tech, until https://app.ever.tech is live. The lines are the same as on the
+not the websites), or its production app where that environment has none. Ever Traduora's
+production app is not live yet, so production links to its site, https://traduora.co. The lines are the same as on the
 Ever websites (homelab `docs/brand/EVER-SITES-UNIFIED-CHROME.md` §4 and §4b); Ever Works translates them
 into its 21 languages by id. Every additional entry is a per-entry decision with a named owner, not a batch one.
 
@@ -99,14 +99,13 @@ them apart.
 
 ## Hosts still being built
 
-No address is `TBD`. Three of them do not answer yet, on purpose (owner, 2026-11-26):
+No address is `TBD`. Checked 2026-12-18:
 
-1. **`ever-traduora` → https://app.traduora.co** (production and stage): Ever Traduora as SaaS, being built.
-   Develop links to the live demo, https://demo.traduora.co.
+1. **`ever-traduora`**: https://app.traduora.co does not answer yet, so production links to https://traduora.co.
+   Switch production to https://app.traduora.co when it is live. Stage links to https://app-stage.traduora.co and
+   develop to the live demo, https://demo.traduora.co.
 2. **`ever-demand` → https://app.everdemand.co**: the Ever Demand admin as SaaS, being built. The entry stays
    `soon` (never a link) until that host answers.
-3. **`ever-tech`**: https://ever.tech today; switch every environment to https://app.ever.tech when the Ever
-   Tech client app is live.
 
 To point a row somewhere else in the meantime, change only its address here: the launchers pick it up on
 their next catalog read (within an hour), with no deploy.
