@@ -12,7 +12,7 @@ launcher without a deploy.
 > Traduora, Demand, Tech), each with its one line and official icon. Each address is the product's **app** for
 > that environment, or its production app where that environment has none (in-app switcher brief, owner
 > 2026-11-26). Ever Demand is listed as `soon`: the launcher shows it with a **Soon** chip and never as a link.
-> No address is `TBD`. Three hosts are still being built and do not answer yet; see **Hosts still being
+> No address is `TBD`. One host is still being built and does not answer yet; see **Hosts still being
 > built** below.
 
 ---
@@ -80,9 +80,9 @@ missing environment is a visible error here rather than a silently absent tile.
 | 30 | `ever-teams` | Ever Teams | `beta` | Work and project management | https://app.ever.team | https://stage.ever.team | https://demo.ever.team |
 | 40 | `ever-gauzy` | Ever Gauzy | `available` | ERP, CRM and HR in one app | https://app.gauzy.co | https://stage.gauzy.co | https://demo.gauzy.co |
 | 50 | `ever-rec` | Ever Rec | `available` | Screen capture and recording | https://app.rec.so | https://app.rec.so | https://app.rec.so |
-| 60 | `ever-traduora` | Ever Traduora | `available` | Translation management for teams | https://app.traduora.co | https://app.traduora.co | https://demo.traduora.co |
+| 60 | `ever-traduora` | Ever Traduora | `available` | Translation management for teams | https://traduora.co | https://app-stage.traduora.co | https://demo.traduora.co |
 | 70 | `ever-demand` | Ever Demand | `soon` | Commerce and on-demand marketplaces | https://app.everdemand.co | https://app.everdemand.co | https://app.everdemand.co |
-| 80 | `ever-tech` | Ever Tech | `available` | Engineers and operated agents for hire | https://ever.tech | https://ever.tech | https://ever.tech |
+| 80 | `ever-tech` | Ever Tech | `available` | Engineers and operated agents for hire | https://app.ever.tech | https://app-stage.ever.tech | https://app-dev.ever.tech |
 
 Each address is the product's **app** for that environment (owner, 2026-11-26: the switcher goes to the apps,
 not the websites), or its production app where that environment has none. Ever Tech has no app yet, so it
